@@ -123,7 +123,7 @@ export const payments = demo(["M-Pesa", "Tigo Pesa", "Airtel Money", "Bank trans
 export const S = {
   nav: [["Menus", "Menyu"], ["Estimate", "Makadirio"], ["Our kitchen", "Jikoni kwetu"], ["FAQ", "Maswali"]],
   quote: ["Get a quote", "Pata bei"],
-  kicker: ["Event catering · Dar es Salaam", "Upishi wa matukio · Dar es Salaam"],
+  kicker: ["Event catering · Morogoro", "Upishi wa matukio · Morogoro"],
   headline: demo(
     ["Karibu. We cook for the *days your family will remember.*", "Karibu. Tunapika kwa ajili ya *siku ambazo familia yako haitazisahau.*"],
     ["Karibu.", "Karibu."]
