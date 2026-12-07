@@ -129,8 +129,8 @@ export const S = {
     ["Karibu.", "Karibu."]
   ),
   sub: demo(
-    ["Weddings, send-offs, kitchen parties, seminars and msiba. Cooked fresh on the day, served hot, cleared up after. Tell us the date and guest count and a priced menu reaches your WhatsApp the same day.",
-     "Harusi, send-off, kitchen party, semina na misiba. Chakula kipya siku yenyewe, kinahudumiwa cha moto, tunasafisha baadaye. Tuambie tarehe na wageni, bei kamili inakufikia WhatsApp siku hiyo hiyo."],
+    ["Weddings, send-offs, kitchen parties and seminars. Cooked fresh on the day, served hot, cleared up after. Tell us the date and guest count and a priced menu reaches your WhatsApp the same day.",
+     "Harusi, send-off, kitchen party na semina. Chakula kipya siku yenyewe, kinahudumiwa cha moto, tunasafisha baadaye. Tuambie tarehe na wageni, bei kamili inakufikia WhatsApp siku hiyo hiyo."],
     ["", ""]
   ),
   chat: ["Chat on WhatsApp", "Ongea nasi WhatsApp"],
