@@ -7,13 +7,13 @@ const demo = (x, empty = []) => (SHOW_DEMO ? x : empty);
 export const brand = demo(
   {
     name: "Pwani Catering", // demo name; the real one comes from Site settings
-    city: "Dar es Salaam",
+    city: "Morogoro",
     whatsapp: "255700000000",
     phone: "+255 700 000 000",
     email: "karibu@example.co.tz",
     instagram: "@pwanicatering",
     hours: ["Mon–Sat, 8am–7pm", "Jumatatu–Jumamosi, saa mbili asubuhi – saa moja jioni"],
-    map: "https://maps.google.com/?q=Dar+es+Salaam",
+    map: "https://maps.google.com/?q=Morogoro",
   },
   { name: "", city: "Dar es Salaam", whatsapp: "", phone: "", email: "", instagram: "", hours: ["", ""], map: "" }
 );
