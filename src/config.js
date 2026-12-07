@@ -15,7 +15,7 @@ export const brand = demo(
     hours: ["Mon–Sat, 8am–7pm", "Jumatatu–Jumamosi, saa mbili asubuhi – saa moja jioni"],
     map: "https://maps.google.com/?q=Morogoro",
   },
-  { name: "", city: "Dar es Salaam", whatsapp: "", phone: "", email: "", instagram: "", hours: ["", ""], map: "" }
+  { name: "", city: "Morogoro", whatsapp: "", phone: "", email: "", instagram: "", hours: ["", ""], map: "" }
 );
 
 export const photos = { hero: "", story: "" };
